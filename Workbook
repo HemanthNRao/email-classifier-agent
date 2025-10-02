@@ -1,0 +1,61 @@
+Categories
+1. Bank Statements
+2. Contact Notes
+3. Credict card Statements and Credict card Transactions
+4. Stock Market spam mails
+5. Funds/Security Balance from NSE or BSE
+6. Groww margin statements
+7. Mutual funds portfolio disclosure
+8. Mutual fund expense ratio update
+
+
+Bank Statements
+Label all banks monthly statements
+Ex:
+    1. Banking/ICICI/Monthly-Statements
+    2. Banking/HDFC/Monthly-Statements
+
+Contact Notes
+Label mail as Investments/Contract-Notes
+
+Credict card Statements and Credict card Transactions
+Label mail as
+    1. Banking/ICICI/Credict-Card-Statements/<last 4 digits of card>
+    2. Banking/HDFC/Credict-Card-Statements/<last 4 digits of card>
+
+Stock Market spam mails
+Label all mails which are like E-voting, Company financial report, Annual General Meeting, Annul meeting invitation, Stock Market Press Release. Label name should be
+Investments/Stock Market spam mails
+
+Funds/Security Balance from NSE or BSE
+Any mails coming from NSE/BSE regarding Funds/Security Balance, Label them as Investments/Balance-Spams. And here exclude mails regarding trades executed
+
+Groww margin statements
+All mails with subject "Report: Daily Margin Statement" Delete them
+
+Mutual funds portfolio disclosure
+Any mails which tells about any mutual fund portfolio disclosure label them as Investment/MF-portfolio-disclosure
+
+Mutual fund expense ratio update
+Any mails which tells about any mutual fund expense ratio update label them as Investment/MF-expenses-ratio-update
+
+
+Labels
+1. Banking/ICICI/Monthly-Statements
+2. Banking/HDFC/Monthly-Statements
+3. Investments/Contract-Notes
+4. Banking/ICICI/Credict-Card-Statements/<last 4 digits of card>
+5. Banking/HDFC/Credict-Card-Statements/<last 4 digits of card>
+6. Investments/Stock Market spam mails
+7. Investments/Balance-Spams
+8. Investment/MF-portfolio-disclosure
+9. Investment/MF-expenses-ratio-update
+
+
+Exceptions and handlings
+1. If any LLM error then classify it las other and skip.
+    if Too many requests error then retry
+2. if json parsing error then throw exception and stop processing
+3. If classification field missing then show error and mark it has Other ans skip
+
+
